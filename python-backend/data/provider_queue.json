@@ -1,0 +1,17 @@
+[
+  {
+    "queue_id": "Q001",
+    "customer_name": "sfdsffs",
+    "area": "FB Area",
+    "service_id": "S001",
+    "service_name": "AC Repair",
+    "provider_id": "P0149",
+    "provider_name": "Kiran Zaidi",
+    "date": "2026-12-06",
+    "slot": "11:00",
+    "priority": "Normal",
+    "status": "Dispatched",
+    "notes": "dsflfdsj",
+    "created_at": "2026-12-06 14:15:19"
+  }
+]
