@@ -1,0 +1,122 @@
+{
+  "total": 8073,
+  "statuses": {
+    "No-show": 979,
+    "In Progress": 1006,
+    "Pending": 1015,
+    "Completed": 4082,
+    "Cancelled": 991
+  },
+  "demand": [
+    {
+      "name": "Home Tutor (Math)",
+      "value": 701
+    },
+    {
+      "name": "GP Consultation",
+      "value": 695
+    },
+    {
+      "name": "Deep Cleaning",
+      "value": 655
+    },
+    {
+      "name": "Plumber",
+      "value": 587
+    },
+    {
+      "name": "Electrician",
+      "value": 549
+    },
+    {
+      "name": "Gas Bill",
+      "value": 520
+    },
+    {
+      "name": "Lab Test at Home",
+      "value": 520
+    },
+    {
+      "name": "Quran Tutor",
+      "value": 516
+    },
+    {
+      "name": "Electricity Bill",
+      "value": 511
+    },
+    {
+      "name": "Dental Check-up",
+      "value": 485
+    },
+    {
+      "name": "Internet Bill",
+      "value": 432
+    },
+    {
+      "name": "Coding Class",
+      "value": 396
+    },
+    {
+      "name": "Physiotherapy Session",
+      "value": 390
+    },
+    {
+      "name": "Mobile Top-up",
+      "value": 326
+    },
+    {
+      "name": "Carpenter",
+      "value": 276
+    },
+    {
+      "name": "Pest Control",
+      "value": 260
+    },
+    {
+      "name": "S001",
+      "value": 254
+    }
+  ],
+  "recent": [
+    {
+      "booking_id": "B008071",
+      "service_name": "Quran Tutor",
+      "area": "Lyari",
+      "provider_id": "P0025",
+      "scheduled_for": "2026-12-04",
+      "status": "Cancelled"
+    },
+    {
+      "booking_id": "B008070",
+      "service_name": "Home Tutor (Math)",
+      "area": "Clifton",
+      "provider_id": "P0165",
+      "scheduled_for": "2026-12-05",
+      "status": "Completed"
+    },
+    {
+      "booking_id": "B008069",
+      "service_name": "Carpenter",
+      "area": "Nazimabad",
+      "provider_id": "P0123",
+      "scheduled_for": "2026-12-02",
+      "status": "Completed"
+    },
+    {
+      "booking_id": "B008068",
+      "service_name": "Coding Class",
+      "area": "Gulistan-e-Johar",
+      "provider_id": "P0028",
+      "scheduled_for": "2026-12-02",
+      "status": "Completed"
+    },
+    {
+      "booking_id": "B008073",
+      "service_name": "Home Tutor (Math)",
+      "area": "DHA",
+      "provider_id": "P0141",
+      "scheduled_for": "2026-12-05",
+      "status": "Cancelled"
+    }
+  ]
+}
